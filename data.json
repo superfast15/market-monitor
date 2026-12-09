@@ -1,5 +1,316 @@
 [
   {
+    "time": "2026-12-09 03:51",
+    "vix": null,
+    "vix_signal": null,
+    "data": [
+      {
+        "symbol": "SPY",
+        "price": 724.36,
+        "change_pct": 0.45,
+        "drop_from_high": 7.3,
+        "high_52w": 781.62,
+        "signals": [
+          "\ud83d\udcca DOWN 7.3% FROM HIGH \u2014 Watch for more weakness."
+        ],
+        "option": {
+          "type": "12-month call",
+          "strike": 725,
+          "expiry_months": 12,
+          "iv": 0.3,
+          "price": 99.32,
+          "delta": 0.61,
+          "gamma": 0.0018,
+          "theta": -0.152,
+          "vega": 2.778,
+          "rho": 3.428
+        },
+        "trend": {
+          "sma200": 735.02,
+          "pct_vs_sma200": -1.5,
+          "above_sma200": false,
+          "label": "\u26d4 BELOW 200-DAY (-1.5%) \u2014 trend may be broken. Higher risk."
+        }
+      },
+      {
+        "symbol": "QQQ",
+        "price": 649.73,
+        "change_pct": 0.86,
+        "drop_from_high": 14.8,
+        "high_52w": 762.86,
+        "signals": [
+          "\u26a0\ufe0f DOWN 14.8% FROM HIGH \u2014 Sweet spot. 12-month LEAPS."
+        ],
+        "option": {
+          "type": "12-month call",
+          "strike": 650,
+          "expiry_months": 12,
+          "iv": 0.3,
+          "price": 89.23,
+          "delta": 0.611,
+          "gamma": 0.002,
+          "theta": -0.136,
+          "vega": 2.491,
+          "rho": 3.078
+        },
+        "trend": {
+          "sma200": 685.65,
+          "pct_vs_sma200": -5.2,
+          "above_sma200": false,
+          "label": "\u26d4 BELOW 200-DAY (-5.2%) \u2014 trend may be broken. Higher risk."
+        }
+      },
+      {
+        "symbol": "AAPL",
+        "price": 354.05,
+        "change_pct": 1.31,
+        "drop_from_high": 1.9,
+        "high_52w": 360.83,
+        "signals": [],
+        "option": {
+          "type": "12-month call",
+          "strike": 355,
+          "expiry_months": 12,
+          "iv": 0.28,
+          "price": 45.52,
+          "delta": 0.608,
+          "gamma": 0.0039,
+          "theta": -0.071,
+          "vega": 1.361,
+          "rho": 1.696
+        },
+        "trend": {
+          "sma200": 307.89,
+          "pct_vs_sma200": 15.0,
+          "above_sma200": true,
+          "label": "\u2705 UPTREND \u2014 +15.0% above 200-day avg. Dips are buyable."
+        }
+      },
+      {
+        "symbol": "NVDA",
+        "price": 129.86,
+        "change_pct": -0.77,
+        "drop_from_high": 46.6,
+        "high_52w": 243.37,
+        "signals": [
+          "\ud83d\udea8 DOWN 46.6% FROM HIGH \u2014 MAJOR opportunity. 2-year LEAPS."
+        ],
+        "option": {
+          "type": "24-month call",
+          "strike": 130,
+          "expiry_months": 24,
+          "iv": 0.5,
+          "price": 39.66,
+          "delta": 0.679,
+          "gamma": 0.0039,
+          "theta": -0.028,
+          "vega": 0.658,
+          "rho": 0.971
+        },
+        "trend": {
+          "sma200": 201.17,
+          "pct_vs_sma200": -35.4,
+          "above_sma200": false,
+          "label": "\u26d4 BELOW 200-DAY (-35.4%) \u2014 trend may be broken. Higher risk."
+        }
+      },
+      {
+        "symbol": "MSFT",
+        "price": 476.88,
+        "change_pct": 3.99,
+        "drop_from_high": 14.7,
+        "high_52w": 559.15,
+        "signals": [
+          "\u26a0\ufe0f DOWN 14.7% FROM HIGH \u2014 Sweet spot. 12-month LEAPS."
+        ],
+        "option": {
+          "type": "12-month call",
+          "strike": 475,
+          "expiry_months": 12,
+          "iv": 0.25,
+          "price": 57.38,
+          "delta": 0.618,
+          "gamma": 0.0032,
+          "theta": -0.088,
+          "vega": 1.818,
+          "rho": 2.374
+        },
+        "trend": {
+          "sma200": 447.89,
+          "pct_vs_sma200": 6.5,
+          "above_sma200": true,
+          "label": "\u2705 UPTREND \u2014 +6.5% above 200-day avg. Dips are buyable."
+        }
+      },
+      {
+        "symbol": "ORLY",
+        "price": 90.07,
+        "change_pct": -2.44,
+        "drop_from_high": 11.8,
+        "high_52w": 102.11,
+        "signals": [
+          "\u26a0\ufe0f DOWN 11.8% FROM HIGH \u2014 Sweet spot. 12-month LEAPS."
+        ],
+        "option": {
+          "type": "12-month call",
+          "strike": 90,
+          "expiry_months": 12,
+          "iv": 0.25,
+          "price": 10.7,
+          "delta": 0.613,
+          "gamma": 0.017,
+          "theta": -0.017,
+          "vega": 0.345,
+          "rho": 0.445
+        },
+        "trend": {
+          "sma200": 90.03,
+          "pct_vs_sma200": 0.0,
+          "above_sma200": true,
+          "label": "\u2705 UPTREND \u2014 +0.0% above 200-day avg. Dips are buyable."
+        }
+      },
+      {
+        "symbol": "SPYM",
+        "price": 85.25,
+        "change_pct": 0.41,
+        "drop_from_high": 7.3,
+        "high_52w": 92.0,
+        "signals": [
+          "\ud83d\udcca DOWN 7.3% FROM HIGH \u2014 Watch for more weakness."
+        ],
+        "option": {
+          "type": "12-month call",
+          "strike": 85,
+          "expiry_months": 12,
+          "iv": 0.3,
+          "price": 11.84,
+          "delta": 0.615,
+          "gamma": 0.0149,
+          "theta": -0.018,
+          "vega": 0.326,
+          "rho": 0.406
+        },
+        "trend": {
+          "sma200": 86.5,
+          "pct_vs_sma200": -1.4,
+          "above_sma200": false,
+          "label": "\u26d4 BELOW 200-DAY (-1.4%) \u2014 trend may be broken. Higher risk."
+        }
+      },
+      {
+        "symbol": "SMH",
+        "price": 422.91,
+        "change_pct": -0.1,
+        "drop_from_high": 37.1,
+        "high_52w": 671.83,
+        "signals": [
+          "\ud83d\udea8 DOWN 37.1% FROM HIGH \u2014 MAJOR opportunity. 2-year LEAPS."
+        ],
+        "option": {
+          "type": "24-month call",
+          "strike": 425,
+          "expiry_months": 24,
+          "iv": 0.35,
+          "price": 95.86,
+          "delta": 0.655,
+          "gamma": 0.0018,
+          "theta": -0.073,
+          "vega": 2.203,
+          "rho": 3.624
+        },
+        "trend": {
+          "sma200": 527.06,
+          "pct_vs_sma200": -19.8,
+          "above_sma200": false,
+          "label": "\u26d4 BELOW 200-DAY (-19.8%) \u2014 trend may be broken. Higher risk."
+        }
+      },
+      {
+        "symbol": "NEE",
+        "price": 85.39,
+        "change_pct": -1.88,
+        "drop_from_high": 13.5,
+        "high_52w": 98.75,
+        "signals": [
+          "\u26a0\ufe0f DOWN 13.5% FROM HIGH \u2014 Sweet spot. 12-month LEAPS."
+        ],
+        "option": {
+          "type": "12-month call",
+          "strike": 85,
+          "expiry_months": 12,
+          "iv": 0.25,
+          "price": 10.3,
+          "delta": 0.619,
+          "gamma": 0.0178,
+          "theta": -0.016,
+          "vega": 0.325,
+          "rho": 0.426
+        },
+        "trend": {
+          "sma200": 86.95,
+          "pct_vs_sma200": -1.8,
+          "above_sma200": false,
+          "label": "\u26d4 BELOW 200-DAY (-1.8%) \u2014 trend may be broken. Higher risk."
+        }
+      },
+      {
+        "symbol": "LLY",
+        "price": 1424.1,
+        "change_pct": -0.31,
+        "drop_from_high": 3.5,
+        "high_52w": 1475.25,
+        "signals": [],
+        "option": {
+          "type": "12-month call",
+          "strike": 1425,
+          "expiry_months": 12,
+          "iv": 0.35,
+          "price": 222.72,
+          "delta": 0.613,
+          "gamma": 0.0008,
+          "theta": -0.333,
+          "vega": 5.451,
+          "rho": 6.504
+        },
+        "trend": {
+          "sma200": 1138.09,
+          "pct_vs_sma200": 25.1,
+          "above_sma200": true,
+          "label": "\u2705 UPTREND \u2014 +25.1% above 200-day avg. Dips are buyable."
+        }
+      },
+      {
+        "symbol": "CAT",
+        "price": 563.4,
+        "change_pct": -0.05,
+        "drop_from_high": 47.5,
+        "high_52w": 1073.46,
+        "signals": [
+          "\ud83d\udea8 DOWN 47.5% FROM HIGH \u2014 MAJOR opportunity. 2-year LEAPS."
+        ],
+        "option": {
+          "type": "24-month call",
+          "strike": 565,
+          "expiry_months": 24,
+          "iv": 0.28,
+          "price": 107.65,
+          "delta": 0.653,
+          "gamma": 0.0017,
+          "theta": -0.085,
+          "vega": 2.943,
+          "rho": 5.203
+        },
+        "trend": {
+          "sma200": 793.76,
+          "pct_vs_sma200": -29.0,
+          "above_sma200": false,
+          "label": "\u26d4 BELOW 200-DAY (-29.0%) \u2014 trend may be broken. Higher risk."
+        }
+      }
+    ]
+  },
+  {
     "time": "2026-12-09 01:29",
     "vix": null,
     "vix_signal": null,
@@ -15287,321 +15598,6 @@
           "theta": -0.077,
           "vega": 2.333,
           "rho": 3.833
-        },
-        "trend": {
-          "sma200": 525.08,
-          "pct_vs_sma200": -14.8,
-          "above_sma200": false,
-          "label": "\u26d4 BELOW 200-DAY (-14.8%) \u2014 trend may be broken. Higher risk."
-        }
-      },
-      {
-        "symbol": "NEE",
-        "price": 83.79,
-        "change_pct": -1.17,
-        "drop_from_high": 15.1,
-        "high_52w": 98.75,
-        "signals": [
-          "\u26a0\ufe0f DOWN 15.1% FROM HIGH \u2014 Sweet spot. 12-month LEAPS."
-        ],
-        "option": {
-          "type": "12-month call",
-          "strike": 84,
-          "expiry_months": 12,
-          "iv": 0.25,
-          "price": 9.81,
-          "delta": 0.608,
-          "gamma": 0.0183,
-          "theta": -0.016,
-          "vega": 0.322,
-          "rho": 0.412
-        },
-        "trend": {
-          "sma200": 87.3,
-          "pct_vs_sma200": -4.0,
-          "above_sma200": false,
-          "label": "\u26d4 BELOW 200-DAY (-4.0%) \u2014 trend may be broken. Higher risk."
-        }
-      },
-      {
-        "symbol": "LLY",
-        "price": 1351.2,
-        "change_pct": -2.28,
-        "drop_from_high": 8.4,
-        "high_52w": 1475.25,
-        "signals": [
-          "\ud83d\udcca DOWN 8.4% FROM HIGH \u2014 Watch for more weakness."
-        ],
-        "option": {
-          "type": "12-month call",
-          "strike": 1350,
-          "expiry_months": 12,
-          "iv": 0.35,
-          "price": 212.26,
-          "delta": 0.615,
-          "gamma": 0.0008,
-          "theta": -0.315,
-          "vega": 5.166,
-          "rho": 6.184
-        },
-        "trend": {
-          "sma200": 1116.27,
-          "pct_vs_sma200": 21.0,
-          "above_sma200": true,
-          "label": "\u2705 UPTREND \u2014 +21.0% above 200-day avg. Dips are buyable."
-        }
-      },
-      {
-        "symbol": "CAT",
-        "price": 537.26,
-        "change_pct": -3.85,
-        "drop_from_high": 50.0,
-        "high_52w": 1073.46,
-        "signals": [
-          "\u26a0\ufe0f DAILY -3.8% \u2014 Notable drop. Monitor closely.",
-          "\ud83d\udea8 DOWN 50.0% FROM HIGH \u2014 MAJOR opportunity. 2-year LEAPS."
-        ],
-        "option": {
-          "type": "24-month call",
-          "strike": 535,
-          "expiry_months": 24,
-          "iv": 0.28,
-          "price": 104.41,
-          "delta": 0.659,
-          "gamma": 0.0017,
-          "theta": -0.081,
-          "vega": 2.786,
-          "rho": 4.997
-        },
-        "trend": {
-          "sma200": 804.9,
-          "pct_vs_sma200": -33.3,
-          "above_sma200": false,
-          "label": "\u26d4 BELOW 200-DAY (-33.3%) \u2014 trend may be broken. Higher risk."
-        }
-      }
-    ]
-  },
-  {
-    "time": "2026-11-19 21:43",
-    "vix": null,
-    "vix_signal": null,
-    "data": [
-      {
-        "symbol": "SPY",
-        "price": 715.78,
-        "change_pct": -1.97,
-        "drop_from_high": 8.4,
-        "high_52w": 781.62,
-        "signals": [
-          "\ud83d\udcca DOWN 8.4% FROM HIGH \u2014 Watch for more weakness."
-        ],
-        "option": {
-          "type": "12-month call",
-          "strike": 715,
-          "expiry_months": 12,
-          "iv": 0.3,
-          "price": 98.81,
-          "delta": 0.613,
-          "gamma": 0.0018,
-          "theta": -0.15,
-          "vega": 2.74,
-          "rho": 3.399
-        },
-        "trend": {
-          "sma200": 732.69,
-          "pct_vs_sma200": -2.3,
-          "above_sma200": false,
-          "label": "\u26d4 BELOW 200-DAY (-2.3%) \u2014 trend may be broken. Higher risk."
-        }
-      },
-      {
-        "symbol": "QQQ",
-        "price": 645.04,
-        "change_pct": -2.19,
-        "drop_from_high": 15.4,
-        "high_52w": 762.86,
-        "signals": [
-          "\u26a0\ufe0f DOWN 15.4% FROM HIGH \u2014 Sweet spot. 12-month LEAPS."
-        ],
-        "option": {
-          "type": "12-month call",
-          "strike": 645,
-          "expiry_months": 12,
-          "iv": 0.3,
-          "price": 88.73,
-          "delta": 0.612,
-          "gamma": 0.002,
-          "theta": -0.135,
-          "vega": 2.472,
-          "rho": 3.058
-        },
-        "trend": {
-          "sma200": 683.0,
-          "pct_vs_sma200": -5.6,
-          "above_sma200": false,
-          "label": "\u26d4 BELOW 200-DAY (-5.6%) \u2014 trend may be broken. Higher risk."
-        }
-      },
-      {
-        "symbol": "AAPL",
-        "price": 349.11,
-        "change_pct": -0.95,
-        "drop_from_high": 3.2,
-        "high_52w": 360.83,
-        "signals": [],
-        "option": {
-          "type": "12-month call",
-          "strike": 350,
-          "expiry_months": 12,
-          "iv": 0.28,
-          "price": 44.91,
-          "delta": 0.608,
-          "gamma": 0.0039,
-          "theta": -0.07,
-          "vega": 1.342,
-          "rho": 1.673
-        },
-        "trend": {
-          "sma200": 302.91,
-          "pct_vs_sma200": 15.3,
-          "above_sma200": true,
-          "label": "\u2705 UPTREND \u2014 +15.3% above 200-day avg. Dips are buyable."
-        }
-      },
-      {
-        "symbol": "NVDA",
-        "price": 146.0,
-        "change_pct": -3.29,
-        "drop_from_high": 40.0,
-        "high_52w": 243.37,
-        "signals": [
-          "\u26a0\ufe0f DAILY -3.3% \u2014 Notable drop. Monitor closely.",
-          "\ud83d\udea8 DOWN 40.0% FROM HIGH \u2014 MAJOR opportunity. 2-year LEAPS."
-        ],
-        "option": {
-          "type": "24-month call",
-          "strike": 146,
-          "expiry_months": 24,
-          "iv": 0.5,
-          "price": 44.64,
-          "delta": 0.68,
-          "gamma": 0.0035,
-          "theta": -0.031,
-          "vega": 0.739,
-          "rho": 1.092
-        },
-        "trend": {
-          "sma200": 203.58,
-          "pct_vs_sma200": -28.3,
-          "above_sma200": false,
-          "label": "\u26d4 BELOW 200-DAY (-28.3%) \u2014 trend may be broken. Higher risk."
-        }
-      },
-      {
-        "symbol": "MSFT",
-        "price": 498.16,
-        "change_pct": -1.99,
-        "drop_from_high": 10.9,
-        "high_52w": 559.15,
-        "signals": [
-          "\u26a0\ufe0f DOWN 10.9% FROM HIGH \u2014 Sweet spot. 12-month LEAPS."
-        ],
-        "option": {
-          "type": "12-month call",
-          "strike": 500,
-          "expiry_months": 12,
-          "iv": 0.25,
-          "price": 58.06,
-          "delta": 0.607,
-          "gamma": 0.0031,
-          "theta": -0.092,
-          "vega": 1.916,
-          "rho": 2.441
-        },
-        "trend": {
-          "sma200": 443.18,
-          "pct_vs_sma200": 12.4,
-          "above_sma200": true,
-          "label": "\u2705 UPTREND \u2014 +12.4% above 200-day avg. Dips are buyable."
-        }
-      },
-      {
-        "symbol": "ORLY",
-        "price": 92.6,
-        "change_pct": -0.82,
-        "drop_from_high": 9.6,
-        "high_52w": 102.46,
-        "signals": [
-          "\ud83d\udcca DOWN 9.6% FROM HIGH \u2014 Watch for more weakness."
-        ],
-        "option": {
-          "type": "12-month call",
-          "strike": 93,
-          "expiry_months": 12,
-          "iv": 0.25,
-          "price": 10.76,
-          "delta": 0.606,
-          "gamma": 0.0166,
-          "theta": -0.017,
-          "vega": 0.356,
-          "rho": 0.453
-        },
-        "trend": {
-          "sma200": 90.07,
-          "pct_vs_sma200": 2.8,
-          "above_sma200": true,
-          "label": "\u2705 UPTREND \u2014 +2.8% above 200-day avg. Dips are buyable."
-        }
-      },
-      {
-        "symbol": "SPYM",
-        "price": 84.26,
-        "change_pct": -1.99,
-        "drop_from_high": 8.4,
-        "high_52w": 92.0,
-        "signals": [
-          "\ud83d\udcca DOWN 8.4% FROM HIGH \u2014 Watch for more weakness."
-        ],
-        "option": {
-          "type": "12-month call",
-          "strike": 84,
-          "expiry_months": 12,
-          "iv": 0.3,
-          "price": 11.71,
-          "delta": 0.615,
-          "gamma": 0.0151,
-          "theta": -0.018,
-          "vega": 0.322,
-          "rho": 0.401
-        },
-        "trend": {
-          "sma200": 86.22,
-          "pct_vs_sma200": -2.3,
-          "above_sma200": false,
-          "label": "\u26d4 BELOW 200-DAY (-2.3%) \u2014 trend may be broken. Higher risk."
-        }
-      },
-      {
-        "symbol": "SMH",
-        "price": 447.48,
-        "change_pct": -2.62,
-        "drop_from_high": 33.4,
-        "high_52w": 671.83,
-        "signals": [
-          "\ud83d\udea8 DOWN 33.4% FROM HIGH \u2014 MAJOR opportunity. 2-year LEAPS."
-        ],
-        "option": {
-          "type": "24-month call",
-          "strike": 445,
-          "expiry_months": 24,
-          "iv": 0.35,
-          "price": 103.45,
-          "delta": 0.663,
-          "gamma": 0.0016,
-          "theta": -0.077,
-          "vega": 2.311,
-          "rho": 3.863
         },
         "trend": {
           "sma200": 525.08,
